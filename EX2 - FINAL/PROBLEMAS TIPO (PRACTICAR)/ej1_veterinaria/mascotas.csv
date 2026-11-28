@@ -1,0 +1,8 @@
+codigo,nombre,especie,raza,fecha_nacimiento,peso_kg,dni_dueno,nombres_dueno,telefono,calle,numero,distrito
+M001,Rocky,perro,Labrador,15/03/2019,28.5,45123678,Carla Mendoza,987654321,Av. Arequipa,1250,Miraflores
+M002,Misha,gato,Siames,02/07/2021,4.2,45123678,Carla Mendoza,987654321,Av. Arequipa,1250,Miraflores
+M003,Kiwi,ave,Periquito,10/01/2023,0.04,40987123,Jorge Quispe,912345678,Jr. Las Begonias,340,Surco
+M004,Toby,perro,Beagle,20/11/2017,12.3,47561234,Lucia Torres,945678123,Calle Los Pinos,85,San Borja
+M005,Luna,gato,Persa,05/05/2020,3.8,42345987,Pedro Huaman,956781234,Av. Larco,620,Miraflores
+M006,Coco,otro,Conejo,12/09/2022,2.1,40987123,Jorge Quispe,912345678,Jr. Las Begonias,340,Surco
+M007,Max,perro,Pastor Aleman,30/06/2016,34.0,48123456,Rosa Vilca,923456781,Av. Primavera,1890,Surco

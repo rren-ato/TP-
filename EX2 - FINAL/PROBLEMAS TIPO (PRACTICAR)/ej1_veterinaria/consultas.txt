@@ -1,0 +1,13 @@
+M001|C001|04/10/2026|Cojera pata trasera|Esguince leve|120.00|Meloxicam|15|5
+M004|C002|08/10/2026|Control anual|Sano|60.00|Ninguno|0|0
+M002|C003|12/10/2026|Vomitos|Gastritis|95.50|Omeprazol|10|10
+M005|C004|20/10/2026|Picazon|Dermatitis alergica|140.00|Prednisona|5|14
+M003|C005|25/10/2026|Plumas caidas|Estres|45.00|Vitaminas|2|7
+M001|C006|03/11/2026|Revision de esguince|Recuperado|50.00|Ninguno|0|0
+M007|C007|07/11/2026|Tos persistente|Traqueobronquitis|180.00|Doxiciclina|100|10
+M006|C008|10/11/2026|No come|Problema dental|210.00|Amoxicilina|50|8
+M004|C009|15/11/2026|Herida en oreja|Otitis|85.00|Gotas oticas|1|6
+M002|C010|18/11/2026|Control de gastritis|Mejoria|40.00|Omeprazol|10|5
+M003|C011|02/01/2022|Control|Sano|30.00|Ninguno|0|0
+M009|C012|19/11/2026|Vacunacion|Sano|70.00|Vacuna triple|1|1
+M005|C013|21/11/2026|Control dermatitis|Mejoria|-20.00|Prednisona|5|7

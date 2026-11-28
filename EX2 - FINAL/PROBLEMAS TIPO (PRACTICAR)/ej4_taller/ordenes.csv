@@ -1,0 +1,12 @@
+numero,dni,cliente,telefono,placa,marca,modelo,anio,kilometraje,descripcion,mano_obra,repuestos,urgente
+1001,41234567,Miguel Paz,961111111,ABC-123,Toyota,Corolla,2015,145000,Cambio de aceite y filtros,60.00,95.00,N
+1002,42345678,Silvia Rios,962222222,BCD-234,Hyundai,Accent,2019,62000,Alineamiento y balanceo,80.00,0.00,N
+1003,43456789,Victor Lazo,963333333,CDE-345,Kia,Rio,2012,198500,Falla de frenos,150.00,320.00,S
+1004,44567890,Patricia Gil,964444444,DEF-456,Toyota,Yaris,2020,38000,Mantenimiento 40000 km,120.00,210.00,N
+1005,45678901,Ruben Cano,965555555,EFG-567,Nissan,Sentra,2016,112300,Ruido en suspension,140.00,260.00,N
+1006,46789012,Lorena Vidal,966666666,FGH-678,Chevrolet,Sail,2014,167800,Recalentamiento del motor,200.00,450.00,S
+1007,47890123,Hector Rey,967777777,GHI-789,Toyota,Hilux,2018,132000,Cambio de embrague,250.00,780.00,N
+1008,41234567,Miguel Paz,961111111,ABC-123,Toyota,Corolla,2015,145000,Revision de luces,30.00,45.00,N
+1009,48901234,Alicia Mora,968888888,HIJ-890,Hyundai,Tucson,2021,41000,Bateria descargada,40.00,380.00,S
+1010,49012345,Fabio Lugo,969999999,IJK-901,Kia,Sportage,2017,121000,Cambio de pastillas,90.00,-150.00,N
+1011,40123456,Gloria Sanz,960000000,JKL-012,Nissan,Versa,2022,15500,Cambio de llantas,60.00,1200.00,N

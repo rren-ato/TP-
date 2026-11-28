@@ -1,0 +1,7 @@
+40011122|Martin Acosta|Peru|991110001
+X1234567|John Miller|Estados Unidos|991110002
+40022233|Rosa Chavez|Peru|991110003
+B9876543|Lucia Fernandez|Argentina|991110004
+C5556667|Pierre Dubois|Francia|991110005
+40033344|Kevin Ramos|Peru|991110006
+X7654321|Emily Clark|Estados Unidos|991110007
