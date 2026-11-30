@@ -1,3 +1,17 @@
+//Generacion de multiples rutas de arch
+void emitirReportesPorCiudad(struct NodoJornada* jornadas) {
+    struct NodoJornada* nj = jornadas;
+    char nombArch[TAM_LINEA];
+    while (nj) {
+        if (esPrimeraDeSuCiudad(nj)) {
+            strcpy(nombArch, PREFIJO_REPORTE);
+            strcat(nombArch, nj->jornada.ciudad);
+            strcat(nombArch, EXTENSION_REPORTE);
+            emitirReporteCiudad(nombArch, jornadas, nj->jornada.ciudad);
+        }
+        nj = nj->siguiente;
+    }
+}
 
 // No hace falta ant: el nodo encontrado conoce a su anterior.
 bool eliminarDeLaLista(const char* codigo, struct NodoDoble*& lista) {
