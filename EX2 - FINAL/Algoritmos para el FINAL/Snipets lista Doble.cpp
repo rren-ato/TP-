@@ -73,3 +73,13 @@ void quitarActo(struct Jornada& jornada, int pos) {
     }
     jornada.cantidad--;
 }
+
+//Validacion de primera lectura 
+bool esPrimeraDeSuCiudad(struct NodoJornada* nj) {
+    struct NodoJornada* p = nj->anterior;
+    while (p and strcmp(p->jornada.ciudad, nj->jornada.ciudad) != 0) {
+        p = p->anterior;
+    }
+    return p == nullptr;
+}
+
