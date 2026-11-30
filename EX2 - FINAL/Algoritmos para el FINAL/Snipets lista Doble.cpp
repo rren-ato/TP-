@@ -1,29 +1,30 @@
 
-void insertarAlFinal(struct Nodo *&lista, struct OtraStruct& valor){
-    struct Nodo *p = lista;
-    struct Nodo * nuevo;
-    nuevo = new struct Nodo;
-    nuevo->siguiente = dato
-    
-}
-
-void eliminarDeLaLista(const char* valorAbuscar, struct Nodo *&lista){
-    struct Nodo* p = buscar(codigo, lista);
-    if(not p){
+// No hace falta ant: el nodo encontrado conoce a su anterior.
+bool eliminarDeLaLista(const char* codigo, struct NodoDoble*& lista) {
+    struct NodoDoble* p = buscar(codigo, lista);
+    if (not p) {
         return false;
     }
-    if(not p->anterior){
+    if (not p->anterior) {
         lista = p->siguiente;
-    }else{
-        p->anterior->siguiente = p->siguiente
+    } else {
+        p->anterior->siguiente = p->siguiente;
     }
-    if(p ->siguiente){
-        p->siguiente->anterior = p->anterior
+    if (p->siguiente) {
+        p->siguiente->anterior = p->anterior;
     }
-    //Liberar memoria
-    
+    // Liberar memoria 
+    liberarParadero(p->paradero);
+    delete p;
+    return true;
 }
 
+// delete[] sobre nullptr no hace nada, por eso no se valida.
+void liberarParadero(struct Paradero& paradero) {
+    delete[] paradero.codigo;
+    delete[] paradero.nombre;
+    delete[] paradero.ubicacion.distrito;
+}
 
 //Buscar lista (respecto a un dia) - si fuera cadena seria con "STRCMP"
 struct NodoStruct* buscarStruct(struct NodoStruct* lista, int dia) {
