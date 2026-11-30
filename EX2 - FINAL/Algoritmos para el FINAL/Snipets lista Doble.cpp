@@ -23,3 +23,52 @@ void eliminarDeLaLista(const char* valorAbuscar, struct Nodo *&lista){
     //Liberar memoria
     
 }
+
+
+//Buscar lista (respecto a un dia) - si fuera cadena seria con "STRCMP"
+struct NodoStruct* buscarStruct(struct NodoStruct* lista, int dia) {
+    struct NodoStruct* p = lista;
+    while (p and p->jornada.dia != dia) {
+        p = p->siguiente;
+    }
+    return p;
+}
+
+//INSERCION AL FINAL DE LA STRUCT
+void insertarStructAlFinal(struct NodoStruct* lista, const struct Jornada& jornada) {
+    struct NodoStruct* p = lista;
+    struct NodoStruct* nuevo;
+    nuevo = new struct NodoStruct;
+    nuevo->jornada = jornada;
+    nuevo->siguiente = nullptr;
+    if (not lista) {
+        nuevo->anterior = nullptr;
+        lista = nuevo;
+    } else {
+        while (p->siguiente) {
+            p = p->siguiente;
+        }
+        nuevo->anterior = p;
+        p->siguiente = nuevo;
+    }
+}
+
+//* Insercion o quitar algo respecto a un orden en la struct
+void insertarActo(struct Jornada& jornada, int pos, const struct Acto& acto) {
+    if (jornada.cantidad == MAX_ACTOS) {
+        cout << "ERROR: La jornada " << jornada.dia << " esta llena" << endl;
+        exit(1);
+    }
+    for (int i = jornada.cantidad; i > pos; i--) {
+        jornada.actos[i] = jornada.actos[i - 1];
+    }
+    jornada.actos[pos] = acto;
+    jornada.cantidad++;
+}
+
+void quitarActo(struct Jornada& jornada, int pos) {
+    for (int i = pos; i < jornada.cantidad - 1; i++) {
+        jornada.actos[i] = jornada.actos[i + 1];
+    }
+    jornada.cantidad--;
+}
